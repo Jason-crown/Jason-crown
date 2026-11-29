@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Jason Klutse 👋</h1>
+<h1 align="center">Hi, I'm Jason Klutse</h1>
 
 <p align="center">
   <b>Software Engineering (Co-op) student @ University of Guelph</b><br>
@@ -13,16 +13,16 @@
 
 ---
 
-## 🚀 Featured projects
+## Featured projects
 
 | Project | What it does | Built with |
 |---|---|---|
-| 🔐 **[ThreatLens](https://github.com/robertrodrigu3z/ThreatLens)** | SOC-style dashboard that detects brute-force and password-spraying attacks in security logs and explains the worst threats with Gemini. Built at GDG HackDay 2026; I work on the back end. | Python · Flask · Tailwind · Gemini API |
-| 🌾 **[Meridian](https://github.com/johnakinyemi-teaching/meridian-release)** | Team project on a 40-contributor forecasting platform. I write regression tests and API docs through pull requests and code review. | Java · Python · Docker |
-| 📄 **[PDF-Merger](https://github.com/Jason-crown/PDF-Merger)** | Combines PDFs, with page selection, through a desktop window or the command line. | Python |
-| 🟡 **[Connect 4 in Assembly](https://github.com/Jason-crown/Assembly-Connect-4-with-Easy68k)** | Connect 4 written in Motorola 68000 Assembly for the Easy68K simulator. | 68k Assembly |
+| **[ThreatLens](https://github.com/robertrodrigu3z/ThreatLens)** | SOC-style dashboard that detects brute-force and password-spraying attacks in security logs and explains the worst threats with Gemini. Built at GDG HackDay 2026; I work on the back end. | Python · Flask · Tailwind · Gemini API |
+| **[Meridian](https://github.com/johnakinyemi-teaching/meridian-release)** | Team project on a 40-contributor forecasting platform. I write regression tests and API docs through pull requests and code review. | Java · Python · Docker |
+| **[PDF-Merger](https://github.com/Jason-crown/PDF-Merger)** | Combines PDFs, with page selection, through a desktop window or the command line. | Python |
+| **[Connect 4 in Assembly](https://github.com/Jason-crown/Assembly-Connect-4-with-Easy68k)** | Connect 4 written in Motorola 68000 Assembly for the Easy68K simulator. | 68k Assembly |
 
-## 🛠️ Tech stack
+## Tech stack
 
 <p>
   <img src="https://skillicons.dev/icons?i=python,c,cpp,java,js,html,css,flask,tailwind,git,docker,linux" alt="Python, C, C++, Java, JavaScript, HTML, CSS, Flask, Tailwind, Git, Docker, Linux">
@@ -30,13 +30,13 @@
 
 <img src="https://img.shields.io/badge/Motorola_68000_Assembly-555555?style=flat-square" alt="Motorola 68000 Assembly">
 
-## 🏆 Beyond class
+## Beyond class
 
-- 🚩 **GryphCTF**, Guelph Cyber Security Society (Mar & Nov 2026)
-- 💻 **SOCIS Coding Competition**, LeetCode/ICPC-style problems (Oct 2026)
-- 🔐 **GDG HackDay**, Hacktoberfest 2026, where ThreatLens started
+- **GryphCTF**, Guelph Cyber Security Society (Mar & Nov 2026)
+- **SOCIS Coding Competition**, LeetCode/ICPC-style problems (Oct 2026)
+- **GDG HackDay**, Hacktoberfest 2026, where ThreatLens started
 
-## 📊 GitHub stats
+## GitHub stats
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=Jason-crown&show_icons=true&count_private=true&hide_rank=true&hide_border=true&theme=transparent" alt="GitHub stats" height="165">
