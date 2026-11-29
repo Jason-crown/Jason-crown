@@ -19,8 +19,9 @@
 |---|---|---|
 | **[ThreatLens](https://github.com/robertrodrigu3z/ThreatLens)** | SOC-style dashboard that detects brute-force and password-spraying attacks in security logs and explains the worst threats with Gemini. Built at GDG HackDay 2026; I work on the back end. | Python · Flask · Tailwind · Gemini API |
 | **[Meridian](https://github.com/johnakinyemi-teaching/meridian-release)** | Team project on a 40-contributor forecasting platform. I write regression tests and API docs through pull requests and code review. | Java · Python · Docker |
+| **[Terminal-Snake](https://github.com/Jason-crown/Terminal-Snake)** | Highly customizable terminal Snake built on a linked-list engine instead of a fixed grid, split into modules with a Makefile. | C · Make |
+| **[Dynamic Board Library](https://github.com/Jason-crown/Dynamic-Board-Library)** | C library for 2D character boards sized at runtime, a base for grid games like chess or tic-tac-toe. Cross-platform Makefile. | C · Make |
 | **[PDF-Merger](https://github.com/Jason-crown/PDF-Merger)** | Combines PDFs, with page selection, through a desktop window or the command line. | Python |
-| **[Connect 4 in Assembly](https://github.com/Jason-crown/Assembly-Connect-4-with-Easy68k)** | Connect 4 written in Motorola 68000 Assembly for the Easy68K simulator. | 68k Assembly |
 
 ## Tech stack
 
